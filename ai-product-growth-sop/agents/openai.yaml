@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Product Growth SOP"
+  short_description: "Run AI product growth sprints from trends to paid users"
+  default_prompt: "Use $ai-product-growth-sop to build a 30-day growth execution plan for my AI product."
