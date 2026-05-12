@@ -116,3 +116,44 @@ For user-facing responses, return:
 - Risks and what to stop doing.
 
 Keep recommendations concrete: page types, keywords, languages, CTAs, tracking events, outreach targets, and exact next actions.
+
+## Post-Indexing Operating Loop (After GSC/GA/Bing/Yandex/Clarity)
+
+When webmaster + analytics setup is already completed, shift from "submission task" to weekly operating mode.  
+Always hand off this three-track loop:
+
+- **Track A: Continuous content**
+  - Ship demand-led pages weekly: alternatives, use-cases, comparisons, templates, examples, FAQ/support pages.
+  - For each new page: canonical 200, in sitemap, internal links, and clear CTA.
+  - Trigger sitemap + IndexNow after publish.
+- **Track B: Conversion optimization**
+  - Separate visibility metrics (`indexing/impressions/CTR`) from business metrics (`signup/activation/purchase`).
+  - Use GA4 + Clarity weekly:
+    - high-impression low-CTR pages => rewrite title/description/intro intent match,
+    - high-entry low-conversion pages => fix above-the-fold CTA, proof blocks, form friction.
+  - Keep a controlled experiment queue instead of random edits.
+- **Track C: Stable backlinks**
+  - Run a weekly backlink queue from relevant sources (directories, resource pages, communities, partner pages).
+  - Record source, target URL, anchor intent, status, live date.
+  - Avoid spammy bulk links during early indexing stabilization.
+
+Default cadence:
+
+- Weekly: 1 technical check + 2-5 pages + 5-20 backlinks + 1-2 conversion fixes.
+- Biweekly: GSC query-intent review + GA4/Clarity funnel review.
+- Monthly: summarize what improved indexing, what improved conversion, and what to stop.
+
+## Skill Routing: When To Use local-seo-growth
+
+Use `ai-product-growth-sop` as the default for product-level growth systems and launch loops.  
+Switch to `local-seo-growth` when the request is primarily about local business SEO operations, including:
+
+- Google Business Profile optimization and local pack visibility.
+- Service-area/city pages for local intent.
+- Review mining/reply systems for local conversion.
+- Citation consistency and local entity cleanup.
+
+If both are needed:
+
+- Use `ai-product-growth-sop` for top-level growth plan and operating cadence.
+- Pull `local-seo-growth` deliverables for the local SEO execution slice only.

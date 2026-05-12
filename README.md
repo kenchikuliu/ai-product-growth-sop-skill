@@ -10,6 +10,17 @@ The skill covers:
 - Skill/template virality.
 - Product Hunt and launch events.
 - Signup, activation, sharing, and payment conversion.
+- Post-indexing operating loops: continuous content, conversion optimization, and stable backlinks.
+
+## Works With local-seo-growth
+
+Use this skill for product-level growth systems.  
+Use `local-seo-growth` for local business execution details (GBP, citations, service-area pages, review systems).
+
+Recommended split:
+
+- `ai-product-growth-sop`: strategy, sprint cadence, growth flywheel, scale/stop rules.
+- `local-seo-growth`: local SEO audits, local page briefs, GBP and citation operations.
 
 ## Install
 
@@ -47,4 +58,3 @@ python3 ai-product-growth-sop/scripts/make_growth_sprint.py \
 ```
 
 This generates a 30-day sprint, experiment backlog, and localization matrix.
-
